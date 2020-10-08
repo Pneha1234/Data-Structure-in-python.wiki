@@ -40,5 +40,5 @@ In general -
 I/O Bound would be slower than Memory Bound would be slower than Cache Bound would be slower than CPU Bound.
 
 still we choose I/O bound over CPU bound in backend because of the following reasons:-
-database calls are asynchronous
-CPU costs more while buying server(production environment)
+* database calls are asynchronous
+* CPU costs more while buying server(production environment)
